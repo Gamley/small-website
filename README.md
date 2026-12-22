@@ -7,7 +7,7 @@ This Website is uhhh something...
 
 ## accessibility
 
-# ![accessibility form WAVE](images/image-1.png)
+# ![accessibility form WAVE](iamges/image-1.png)
 
 
 ##  What's included

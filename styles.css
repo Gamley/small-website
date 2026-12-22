@@ -1,0 +1,242 @@
+* {
+            font-family: "Times New Roman", Times, serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+:root {
+    --primary-deadlock-colour: #41cdda;
+    --secondary-deadlock-colour: #ddb04b
+
+}
+
+/*
+===============================
+HEADER STYLE
+===============================
+*/
+
+ /* Code from Antihuman website */
+header {
+    background-color: #ac06df;
+    color: black;
+    padding: 2rem 0;
+    text-align: center;
+}
+header h1 {
+    font-size: 5rem;
+}
+header p {
+    font-size: 1.3rem;
+}
+
+/*
+===============================
+NAV STYLE
+===============================
+*/
+nav {
+    background-color: #a58f40;
+    padding: 0.7rem 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 2.3rem;
+}
+
+nav a { 
+    color: black;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    background-color: wheat;
+    border-radius: 10rem;
+    
+}
+
+nav a:hover {
+    background-color: rgba(34, 33, 33, 0.247);
+}
+
+/*
+===============================
+MAIN STYLE
+===============================
+*/
+
+
+
+ /* Code from Antihuman website */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+}
+   
+ /* Code from Antihuman website */
+.card {
+    min-height: 600px;
+    max-width: 500px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 1.5rem;
+}
+
+ /* Code from Antihuman website */
+#Content {
+    /* background-image:url(iamges/maid_midnight.png); /* temp */ 
+    margin: 0 auto;
+    max-width: 1200px;
+    margin-top: 2rem; margin-bottom: 2rem;
+
+    border-radius: 10px;
+}
+
+#Content button {
+    background-color: wheat;
+}
+
+#charlore {
+    
+    margin: 50px;
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #000000;
+}
+
+#charlore h3 p {
+    height: fit-content;
+    width: fit-content;
+    color: white;
+}
+
+#charlore p  {
+    color: white;
+}
+
+#charlore h3 {
+    margin: 5px;
+    margin-left: 10px;
+}
+
+#charlore div {
+    display: flex;
+    flex-direction: row;
+}
+
+
+/*
+===============================
+DEADLOCK STYLE
+===============================
+*/
+
+/* Colours are bases on the Hidden King and the ArchMother from Deadlock :0 */
+.deadlock {
+    background-image: linear-gradient(90deg, var(--primary-deadlock-colour), var(--secondary-deadlock-colour))
+}
+
+/* Colours for the diff chars */
+.Violet {
+    background-image: linear-gradient(95deg, #dc2567, #a122ac, #0f1130);
+    /* background-color: #b91d1c; */
+
+}
+
+.TheLash {
+    background-color: lightblue;
+}
+
+.Rem {
+    background-color: lightblue;
+}
+
+
+/*
+===============================
+ART STYLE
+===============================
+*/
+
+#ikea { 
+    text-align: center;
+    padding-top: 100px;
+}
+
+#ikea div {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1200px;
+
+}
+
+.art {
+    border-style: solid;
+    border-color: #000000;
+    min-width: 250px;
+    min-height: 250px;
+    margin: 5px;
+
+}
+
+/*
+===============================
+ABOUT STYLE
+===============================
+*/
+
+.about {
+    text-align: center;
+    margin: 100px;
+    margin-bottom: 300px;
+
+}
+
+
+/*
+===============================
+FOOTER STYLE
+===============================
+*/
+
+ /* Code from Antihuman website */
+ #footer {
+            background-color: #1f2937;
+            color: white;
+            text-align: center;
+            padding: 1rem 0;
+        }
+        
+.link {
+    color: white
+
+}
+
+/*
+===============================
+OTHER (Images)
+===============================
+*/
+
+
+ /* 
+ Code from Antihuman website 
+ To make images look good :)
+ */
+img {
+    width: 250px;
+    height: 250px;
+    margin: 5px;
+}
+
+#charlore img {
+    border-radius: 10px;
+    border-style: solid;
+    border-color: #000;
+}

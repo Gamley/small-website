@@ -1,4 +1,4 @@
-# [ANTIHUMAN LORE WEBSITE](https://gamley.github.io/small-website/index.html)
+# [Cool Website](https://gamley.github.io/small-website/index.html)
 
 ## Overview
 
@@ -7,7 +7,7 @@ This Website is uhhh something...
 
 ## accessibility
 
-# ![alt text](image-1.png)
+# ![accessibility form WAVE](image-1.png)
 
 
 ##  What's included
